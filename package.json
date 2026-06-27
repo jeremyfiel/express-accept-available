@@ -1,0 +1,47 @@
+{
+  "name": "express-accept-available",
+  "version": "1.0.0",
+  "description": "Express middleware that dynamically injects the Accept-Available response header on 406 content negotiation failures.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run"
+  },
+  "keywords": [
+    "express",
+    "middleware",
+    "http",
+    "ietf",
+    "content-negotiation",
+    "406",
+    "structured-fields",
+    "headers"
+  ],
+  "author": "Jeremy Fiel <jeremy.fiel@company.com>",
+  "license": "MIT",
+  "dependencies": {
+    "http-structured-fields": "^1.0.0",
+    "rfc9457": "^16.0.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/supertest": "^7.2.0",
+    "supertest": "^7.2.2",
+    "typescript": "^5.0.0",
+    "vitest": "^4.1.9"
+  },
+  "peerDependencies": {
+    "express": "^4.0.0 || ^5.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jeremyfiel/express-accept-available"
+  },
+  "bugs": {
+    "url": "https://github.com/jeremyfiel/express-accept-available/issues"
+  }
+}
